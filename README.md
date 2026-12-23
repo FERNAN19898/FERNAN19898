@@ -1,10 +1,10 @@
 <div align="center">
   
-  # Fernando Espejo (@FERNAN19898)
-  ### 💻 Ingeniería de TIC en la Escuela Superior de Tecnología de SENATI | 🛠️ Full-Stack, Linux & Sistemas Embebidos (ESP32)
+  # Hi, I'm Fernando Espejo (@FERNAN19898)
+
   <!-- BADGES DE PERSONALIDAD Y ESTADO -->
   <p>
-    <img src="https://img.shields.io/badge/MBTI-ISTP-1f2937?style=for-the-badge&logo=target&logoColor=white" alt="MBTI ISTP" />
+    <img src="https://img.shields.io/badge/MBTI -ISTP-1f2937?style=for-the-badge&logo=target&logoColor=white" alt="MBTI ISTP" />
     <img src="https://img.shields.io/badge/Eneagrama-1w9%20sx1-3b82f6?style=for-the-badge&logo=sparkles&logoColor=white" alt="Enneagram 1w9 sx1" />
     <img src="https://img.shields.io/badge/OS-Linux%20%7C%20Red%20Hat%20%7C%20Ubuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
     <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Lima%2C%20Per%C3%BA-D91023?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lima, Perú" />
@@ -14,16 +14,16 @@
 
 ---
 
-## ⚡ Sobre Mí
+## About Me
 
-- 🎓 Estudiante de **Ingeniería de Tecnologías de la Información y Comunicación (TIC)** en **la Escuela Superior de Tecnología de SENATI**.
-- 🧠 Perfil **ISTP 1w9 sx1**: pragmático, analítico y enfocado en entender cómo funcionan los sistemas desde el silicio y la electrónica hasta la nube.
-- 🔌 Me muevo entre dos mundos: el **desarrollo de software** (aplicaciones de escritorio, APIs backend con Node.js/Express, desarrollo web y móvil) y el **hardware/sistemas embebidos** (firmware en C/C++ para **ESP32**, FreeRTOS, periféricos I2C, RFID y diseño/impresión 3D).
-- 🏢 Administro y desarrollo la infraestructura digital y sistemas internos para **Óptica Luhan Cheng**.
+- 🎓 Soy estudiante de **Ingeniería de Tecnologías de la Información y Comunicación (TIC)** en **la Escuela Superior de Tecnología de SENATI**.
+- 🧠 Me identifico como  **ISTP 1w9 sx1**: pragmático, analítico y con una necesidad de entender cómo funcionan los sistemas desde su principio basico hasta lo mas abstracto.
+- 🔌 Soy de todo un poco, me muevo entre dos mundos: el **desarrollo de software** (haciendo programas basicos, APIs backend con Node.js/Express, desarrollo web y móvil) y el **hardware/sistemas embebidos** (firmware en C/C++ para **ESP32**, FreeRTOS, periféricos I2C, RFID y diseño/impresión 3D).
+- 🏢 Administro y desarrollo la infraestructura digital y sistemas internos para **Óptica Luhan Cheng** en el centro de Lima.
 - 🎮 En mis ratos libres experimento con motores de videojuegos (**Godot**, **Haxe**), configuro servidores en **Linux** y diseño piezas en CAD para impresión 3D.
 ---
 
-## 🗣️ Lenguajes Conocidos
+## Lenguajes Conocidos
 
 > *"No tendre 500 certificados pero estos lenguajes los he usado alguna vez para armar proyectos. El arte de adaptarse a todo."*
 
@@ -57,7 +57,7 @@
 
 ---
 
-## 🛠️ Tecnologías, Entornos y Herramientas
+## Tecnologías, Entornos y Herramientas
 
 <div align="center">
 
@@ -83,20 +83,28 @@
 
 ---
 
-## 🚀 Proyectos Destacados
+## Proyectos Destacados
 
 <div align="center">
   <table>
     <tr>
-      <!-- ================================================================= -->
-      <!-- CUADRO DE PROYECTO 1: COPIA ESTE BLOQUE <td> PARA CADA PROYECTO   -->
-      <!-- ================================================================= -->
       <td align="center" width="260px">
         <br>
         <a href="https://github.com/FERNAN19898/credi-quiosco">
-          <img src="https://raw.githubusercontent.com/FERNAN19898/credi-quiosco/HEAD/media/logo.svg" width="110px" alt="credi-quiosco logo" />
+          <img src="https://raw.githubusercontent.com/FERNAN19898/credi-quiosco/HEAD/media/logo.svg" width="2000px" alt="credi-quiosco logo" />
         </a>
         <h3>Credi Quiosco</h3>
+        <a href="https://github.com/FERNAN19898/credi-quiosco">
+          <img src="https://img.shields.io/badge/Ir_al_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ir al Repositorio" />
+        </a>
+        <br><br>
+      </td>
+      <td align="center" width="260px">
+        <br>
+        <a href="https://github.com/FERNAN19898/credi-quiosco">
+          <img src="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port/blob/main/icon.png?raw=true" width="80px" alt="credi-quiosco logo" />
+        </a>
+        <h3>QT Mod VR Port</h3>
         <a href="https://github.com/FERNAN19898/credi-quiosco">
           <img src="https://img.shields.io/badge/Ir_al_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ir al Repositorio" />
         </a>
