@@ -101,7 +101,7 @@
       </td>
       <td align="center" width="260px">
         <br>
-        <a href="https://github.com/FERNAN19898/credi-quiosco">
+        <a href="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port">
           <img src="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port/blob/main/icon.png?raw=true" width="80px" alt="credi-quiosco logo" />
         </a>
         <h3>QT Mod VR Port</h3>
