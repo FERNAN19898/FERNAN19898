@@ -105,7 +105,7 @@
           <img src="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port/blob/main/icon.png?raw=true" width="80px" alt="credi-quiosco logo" />
         </a>
         <h3>QT Mod VR Port</h3>
-        <a href="https://github.com/FERNAN19898/credi-quiosco">
+        <a href="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port">
           <img src="https://img.shields.io/badge/Ir_al_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ir al Repositorio" />
         </a>
         <br><br>
