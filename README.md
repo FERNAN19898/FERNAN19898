@@ -101,6 +101,17 @@
       </td>
       <td align="center" width="260px">
         <br>
+        <a href="https://github.com/FERNAN19898/diss">
+          <img src="http://raw.githubusercontent.com/FERNAN19898/diss/main-/-App/resources/diagrams/banner-bg.svg" width="2000px" alt="diss logo" />
+        </a>
+        <h3>D.I.S.S</h3>
+        <a href="https://github.com/FERNAN19898/diss">
+          <img src="https://img.shields.io/badge/Ir_al_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ir al Repositorio" />
+        </a>
+        <br><br>
+      </td>
+      <td align="center" width="260px">
+        <br>
         <a href="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port">
           <img src="https://github.com/FERNAN19898/Funkin-VR-QT-Mod-Port/blob/main/icon.png?raw=true" width="80px" alt="credi-quiosco logo" />
         </a>
